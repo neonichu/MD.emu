@@ -9,7 +9,7 @@ uint isROMExtension(const char *name);
     Load a normal file, or ZIP/GZ archive.
     Returns NULL if an error occured.
 */
-EVISIBLE uint8 *load_archive(char *filename, int *file_size)
+uint8 *load_archive(char *filename, int *file_size)
 {
     int size = 0;
     uint8 *buf = NULL;
@@ -129,7 +129,7 @@ EVISIBLE uint8 *load_archive(char *filename, int *file_size)
 
         /* Close file */
         gd->close();
-
+        
         /* Update file size and return pointer to file data */
         *file_size = size;
         return (buf);

@@ -9,24 +9,24 @@
 /* Begin PBXBuildFile section */
 		69CFDD5F1506039500F0C0AE /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69CFDD5E1506039500F0C0AE /* Foundation.framework */; };
 		69CFDD611506039500F0C0AE /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69CFDD601506039500F0C0AE /* CoreGraphics.framework */; };
-		69CFDEC2150604AD00F0C0AE /* coreaudio.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDD81150604AC00F0C0AE /* coreaudio.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
+		69CFDEC2150604AD00F0C0AE /* coreaudio.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDD81150604AC00F0C0AE /* coreaudio.cc */; };
 		69CFDEE3150604AD00F0C0AE /* iphone.mm in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDDC0150604AC00F0C0AE /* iphone.mm */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC -fno-objc-arc"; }; };
-		69CFDEF3150604AD00F0C0AE /* Fs.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDDE8150604AC00F0C0AE /* Fs.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69CFDEF5150604AD00F0C0AE /* FsPosix.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDDEC150604AC00F0C0AE /* FsPosix.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69CFDEFA150604AD00F0C0AE /* opengl.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE0C150604AC00F0C0AE /* opengl.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69CFDEFE150604AD00F0C0AE /* FSPicker.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE1A150604AC00F0C0AE /* FSPicker.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
+		69CFDEF3150604AD00F0C0AE /* Fs.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDDE8150604AC00F0C0AE /* Fs.cc */; };
+		69CFDEF5150604AD00F0C0AE /* FsPosix.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDDEC150604AC00F0C0AE /* FsPosix.cc */; };
+		69CFDEFA150604AD00F0C0AE /* opengl.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE0C150604AC00F0C0AE /* opengl.cc */; };
+		69CFDEFE150604AD00F0C0AE /* FSPicker.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE1A150604AC00F0C0AE /* FSPicker.cc */; };
 		69CFDF00150604AD00F0C0AE /* GuiTable1D.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE1E150604AC00F0C0AE /* GuiTable1D.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
 		69CFDF02150604AD00F0C0AE /* ScrollView1D.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE22150604AC00F0C0AE /* ScrollView1D.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69CFDF03150604AD00F0C0AE /* View.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE24150604AC00F0C0AE /* View.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69CFDF0C150604AD00F0C0AE /* IoFd.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE3D150604AC00F0C0AE /* IoFd.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69CFDF0D150604AD00F0C0AE /* Io.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE3F150604AC00F0C0AE /* Io.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69CFDF10150604AD00F0C0AE /* IoMmapFd.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE45150604AC00F0C0AE /* IoMmapFd.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69CFDF12150604AD00F0C0AE /* IoMmapGeneric.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE49150604AC00F0C0AE /* IoMmapGeneric.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69CFDF13150604AD00F0C0AE /* IoMmap.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE4B150604AC00F0C0AE /* IoMmap.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69CFDF1D150604AD00F0C0AE /* Pixmap.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE64150604AC00F0C0AE /* Pixmap.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69CFDF24150604AD00F0C0AE /* ResourceFont.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE74150604AC00F0C0AE /* ResourceFont.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69CFDF27150604AD00F0C0AE /* ResourceImageGlyph.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE7A150604AC00F0C0AE /* ResourceImageGlyph.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69CFDF2A150604AD00F0C0AE /* ResourceImage.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE80150604AC00F0C0AE /* ResourceImage.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
+		69CFDF03150604AD00F0C0AE /* View.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE24150604AC00F0C0AE /* View.cc */; };
+		69CFDF0C150604AD00F0C0AE /* IoFd.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE3D150604AC00F0C0AE /* IoFd.cc */; };
+		69CFDF0D150604AD00F0C0AE /* Io.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE3F150604AC00F0C0AE /* Io.cc */; };
+		69CFDF10150604AD00F0C0AE /* IoMmapFd.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE45150604AC00F0C0AE /* IoMmapFd.cc */; };
+		69CFDF12150604AD00F0C0AE /* IoMmapGeneric.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE49150604AC00F0C0AE /* IoMmapGeneric.cc */; };
+		69CFDF13150604AD00F0C0AE /* IoMmap.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE4B150604AC00F0C0AE /* IoMmap.cc */; };
+		69CFDF1D150604AD00F0C0AE /* Pixmap.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE64150604AC00F0C0AE /* Pixmap.cc */; };
+		69CFDF24150604AD00F0C0AE /* ResourceFont.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE74150604AC00F0C0AE /* ResourceFont.cc */; };
+		69CFDF27150604AD00F0C0AE /* ResourceImageGlyph.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE7A150604AC00F0C0AE /* ResourceImageGlyph.cc */; };
+		69CFDF2A150604AD00F0C0AE /* ResourceImage.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE80150604AC00F0C0AE /* ResourceImage.cc */; };
 		69CFDF321506085100F0C0AE /* OpenGLES.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69CFDF311506085100F0C0AE /* OpenGLES.framework */; };
 		69CFDF34150608C800F0C0AE /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69CFDF33150608C800F0C0AE /* AudioToolbox.framework */; };
 		69CFDF361506096700F0C0AE /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69CFDF351506096600F0C0AE /* QuartzCore.framework */; };
@@ -34,15 +34,10 @@
 		69CFDF391506099000F0C0AE /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69CFDD5C1506039500F0C0AE /* UIKit.framework */; };
 		69CFDF3C15060B3A00F0C0AE /* reader.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDDDE150604AC00F0C0AE /* reader.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
 		69CFDF3D15060B3A00F0C0AE /* reader.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDDE3150604AC00F0C0AE /* reader.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69CFDF3E15060B3A00F0C0AE /* IoZip.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE51150604AC00F0C0AE /* IoZip.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
+		69CFDF3E15060B3A00F0C0AE /* IoZip.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE51150604AC00F0C0AE /* IoZip.cc */; };
 		69CFDF3F15060B3A00F0C0AE /* ResourceFace.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE6A150604AC00F0C0AE /* ResourceFace.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69CFDF4015060B3A00F0C0AE /* ResourceFontFreetype.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE72150604AC00F0C0AE /* ResourceFontFreetype.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69CFDF4115060B3A00F0C0AE /* ResourceImagePng.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE7E150604AC00F0C0AE /* ResourceImagePng.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69CFDF4915060C5C00F0C0AE /* ioapi.o in Frameworks */ = {isa = PBXBuildFile; fileRef = 69CFDF4415060C5C00F0C0AE /* ioapi.o */; };
-		69CFDF4A15060C5C00F0C0AE /* libfreetype.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 69CFDF4515060C5C00F0C0AE /* libfreetype.a */; };
-		69CFDF4B15060C5C00F0C0AE /* libpng15.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 69CFDF4615060C5C00F0C0AE /* libpng15.a */; };
-		69CFDF4C15060C5C00F0C0AE /* unzip.o in Frameworks */ = {isa = PBXBuildFile; fileRef = 69CFDF4715060C5C00F0C0AE /* unzip.o */; };
-		69CFDF4D15060C5C00F0C0AE /* zip.o in Frameworks */ = {isa = PBXBuildFile; fileRef = 69CFDF4815060C5C00F0C0AE /* zip.o */; };
+		69CFDF4015060B3A00F0C0AE /* ResourceFontFreetype.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE72150604AC00F0C0AE /* ResourceFontFreetype.cc */; };
+		69CFDF4115060B3A00F0C0AE /* ResourceImagePng.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDE7E150604AC00F0C0AE /* ResourceImagePng.cc */; };
 		69CFDFC415060F8300F0C0AE /* fileio.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDF4F15060F8200F0C0AE /* fileio.cc */; };
 		69CFDFC515060F8300F0C0AE /* areplay.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDF5415060F8200F0C0AE /* areplay.cc */; };
 		69CFDFC615060F8300F0C0AE /* eeprom.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69CFDF5615060F8200F0C0AE /* eeprom.cc */; };
@@ -93,15 +88,23 @@
 		69E5585115061D6D001407C0 /* Recent.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69E5584815061D6D001407C0 /* Recent.cc */; };
 		69E5585215061D6D001407C0 /* Screenshot.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69E5584915061D6D001407C0 /* Screenshot.cc */; };
 		69E5585315061D6D001407C0 /* VController.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69E5584A15061D6D001407C0 /* VController.cc */; };
-		69E5585515061EA6001407C0 /* libBTstack.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 69E5585415061EA6001407C0 /* libBTstack.a */; };
 		69E5585D15061F32001407C0 /* btstack.cc in Sources */ = {isa = PBXBuildFile; fileRef = 69E5585B15061F32001407C0 /* btstack.cc */; settings = {COMPILER_FLAGS = "-DIMAGINE_SRC"; }; };
-		69E5585E15061F32001407C0 /* build.mk in Resources */ = {isa = PBXBuildFile; fileRef = 69E5585C15061F32001407C0 /* build.mk */; };
 		69E5586115061F5B001407C0 /* libz.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 69E5586015061F5B001407C0 /* libz.dylib */; };
 		69E558A4150645E5001407C0 /* padButton.png in Resources */ = {isa = PBXBuildFile; fileRef = 69E558A2150645E5001407C0 /* padButton.png */; };
 		69E558A5150645E5001407C0 /* xButton.png in Resources */ = {isa = PBXBuildFile; fileRef = 69E558A3150645E5001407C0 /* xButton.png */; };
 		69E558A715064624001407C0 /* Vera.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 69E558A615064624001407C0 /* Vera.ttf */; };
-		69E558AA1506468D001407C0 /* overlays64.png in Resources */ = {isa = PBXBuildFile; fileRef = 69E558A81506468D001407C0 /* overlays64.png */; };
 		69E558AB1506468D001407C0 /* overlays128.png in Resources */ = {isa = PBXBuildFile; fileRef = 69E558A91506468D001407C0 /* overlays128.png */; };
+		8465BE0A178D0DCC00EBD918 /* Default-568h@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 8465BE09178D0DCC00EBD918 /* Default-568h@2x.png */; };
+		8465BE14178D20CE00EBD918 /* icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 8465BE13178D20CE00EBD918 /* icon.png */; };
+		8465BE16178D211700EBD918 /* icon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 8465BE15178D211700EBD918 /* icon@2x.png */; };
+		8470C1041795ACD0005F5168 /* iTunesArtwork in Resources */ = {isa = PBXBuildFile; fileRef = 8470C1031795ACCF005F5168 /* iTunesArtwork */; };
+		84AE73D917903611000CD71E /* icon-72.png in Resources */ = {isa = PBXBuildFile; fileRef = 84AE73D817903611000CD71E /* icon-72.png */; };
+		84E2462917919DB10019F113 /* ioapi.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 84E2462317919DB10019F113 /* ioapi.a */; };
+		84E2462A17919DB10019F113 /* libBTstack.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 84E2462417919DB10019F113 /* libBTstack.a */; };
+		84E2462B17919DB10019F113 /* libfreetype.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 84E2462517919DB10019F113 /* libfreetype.a */; };
+		84E2462C17919DB10019F113 /* libpng15.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 84E2462617919DB10019F113 /* libpng15.a */; };
+		84E2462D17919DB10019F113 /* unzip.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 84E2462717919DB10019F113 /* unzip.a */; };
+		84E2462E17919DB10019F113 /* zip.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 84E2462817919DB10019F113 /* zip.a */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -301,16 +304,10 @@
 		69CFDEBD150604AC00F0C0AE /* Vector3d.hh */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = Vector3d.hh; sourceTree = "<group>"; };
 		69CFDEBE150604AC00F0C0AE /* Vector4d.hh */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = Vector4d.hh; sourceTree = "<group>"; };
 		69CFDF2F1506064200F0C0AE /* config.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = config.h; path = gen/config.h; sourceTree = "<group>"; };
-		69CFDF301506064200F0C0AE /* meta.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = meta.h; path = gen/meta.h; sourceTree = "<group>"; };
 		69CFDF311506085100F0C0AE /* OpenGLES.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGLES.framework; path = System/Library/Frameworks/OpenGLES.framework; sourceTree = SDKROOT; };
 		69CFDF33150608C800F0C0AE /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
 		69CFDF351506096600F0C0AE /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
 		69CFDF371506097E00F0C0AE /* MessageUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MessageUI.framework; path = System/Library/Frameworks/MessageUI.framework; sourceTree = SDKROOT; };
-		69CFDF4415060C5C00F0C0AE /* ioapi.o */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.objfile"; name = ioapi.o; path = "imagine/bundle/darwin-iOS/armv7/lib/ioapi.o"; sourceTree = "<group>"; };
-		69CFDF4515060C5C00F0C0AE /* libfreetype.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libfreetype.a; path = "imagine/bundle/darwin-iOS/armv7/lib/libfreetype.a"; sourceTree = "<group>"; };
-		69CFDF4615060C5C00F0C0AE /* libpng15.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libpng15.a; path = "imagine/bundle/darwin-iOS/armv7/lib/libpng15.a"; sourceTree = "<group>"; };
-		69CFDF4715060C5C00F0C0AE /* unzip.o */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.objfile"; name = unzip.o; path = "imagine/bundle/darwin-iOS/armv7/lib/unzip.o"; sourceTree = "<group>"; };
-		69CFDF4815060C5C00F0C0AE /* zip.o */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.objfile"; name = zip.o; path = "imagine/bundle/darwin-iOS/armv7/lib/zip.o"; sourceTree = "<group>"; };
 		69CFDF4F15060F8200F0C0AE /* fileio.cc */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = fileio.cc; sourceTree = "<group>"; };
 		69CFDF5015060F8200F0C0AE /* fileio.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = fileio.h; sourceTree = "<group>"; };
 		69CFDF5115060F8200F0C0AE /* genplus-config.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = "genplus-config.h"; path = "MD.emu/src/genplus-config.h"; sourceTree = SOURCE_ROOT; };
@@ -427,15 +424,24 @@
 		69E5584815061D6D001407C0 /* Recent.cc */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Recent.cc; path = EmuFramework/src/Recent.cc; sourceTree = SOURCE_ROOT; };
 		69E5584915061D6D001407C0 /* Screenshot.cc */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Screenshot.cc; path = EmuFramework/src/Screenshot.cc; sourceTree = SOURCE_ROOT; };
 		69E5584A15061D6D001407C0 /* VController.cc */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = VController.cc; path = EmuFramework/src/VController.cc; sourceTree = SOURCE_ROOT; };
-		69E5585415061EA6001407C0 /* libBTstack.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libBTstack.a; path = "imagine/bundle/darwin-iOS/armv7/lib/libBTstack.a"; sourceTree = "<group>"; };
 		69E5585B15061F32001407C0 /* btstack.cc */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = btstack.cc; sourceTree = "<group>"; };
 		69E5585C15061F32001407C0 /* build.mk */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = build.mk; sourceTree = "<group>"; };
 		69E5586015061F5B001407C0 /* libz.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libz.dylib; path = usr/lib/libz.dylib; sourceTree = SDKROOT; };
 		69E558A2150645E5001407C0 /* padButton.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = padButton.png; path = EmuFramework/res/ui/padButton.png; sourceTree = "<group>"; };
 		69E558A3150645E5001407C0 /* xButton.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = xButton.png; path = EmuFramework/res/ui/xButton.png; sourceTree = "<group>"; };
 		69E558A615064624001407C0 /* Vera.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Vera.ttf; sourceTree = "<group>"; };
-		69E558A81506468D001407C0 /* overlays64.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = overlays64.png; path = "EmuFramework/res/overlays/NES-style/overlays64.png"; sourceTree = "<group>"; };
 		69E558A91506468D001407C0 /* overlays128.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = overlays128.png; path = "EmuFramework/res/overlays/NES-style/overlays128.png"; sourceTree = "<group>"; };
+		8465BE09178D0DCC00EBD918 /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default-568h@2x.png"; sourceTree = "<group>"; };
+		8465BE13178D20CE00EBD918 /* icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon.png; sourceTree = "<group>"; };
+		8465BE15178D211700EBD918 /* icon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon@2x.png"; sourceTree = "<group>"; };
+		8470C1031795ACCF005F5168 /* iTunesArtwork */ = {isa = PBXFileReference; lastKnownFileType = file; path = iTunesArtwork; sourceTree = "<group>"; };
+		84AE73D817903611000CD71E /* icon-72.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon-72.png"; sourceTree = "<group>"; };
+		84E2462317919DB10019F113 /* ioapi.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = ioapi.a; path = "imagine/bundle/darwin-iOS/armv7_armv7s/ioapi.a"; sourceTree = "<group>"; };
+		84E2462417919DB10019F113 /* libBTstack.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libBTstack.a; path = "imagine/bundle/darwin-iOS/armv7_armv7s/libBTstack.a"; sourceTree = "<group>"; };
+		84E2462517919DB10019F113 /* libfreetype.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libfreetype.a; path = "imagine/bundle/darwin-iOS/armv7_armv7s/libfreetype.a"; sourceTree = "<group>"; };
+		84E2462617919DB10019F113 /* libpng15.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libpng15.a; path = "imagine/bundle/darwin-iOS/armv7_armv7s/libpng15.a"; sourceTree = "<group>"; };
+		84E2462717919DB10019F113 /* unzip.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = unzip.a; path = "imagine/bundle/darwin-iOS/armv7_armv7s/unzip.a"; sourceTree = "<group>"; };
+		84E2462817919DB10019F113 /* zip.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = zip.a; path = "imagine/bundle/darwin-iOS/armv7_armv7s/zip.a"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -444,12 +450,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				69E5586115061F5B001407C0 /* libz.dylib in Frameworks */,
-				69E5585515061EA6001407C0 /* libBTstack.a in Frameworks */,
-				69CFDF4915060C5C00F0C0AE /* ioapi.o in Frameworks */,
-				69CFDF4A15060C5C00F0C0AE /* libfreetype.a in Frameworks */,
-				69CFDF4B15060C5C00F0C0AE /* libpng15.a in Frameworks */,
-				69CFDF4C15060C5C00F0C0AE /* unzip.o in Frameworks */,
-				69CFDF4D15060C5C00F0C0AE /* zip.o in Frameworks */,
 				69CFDF391506099000F0C0AE /* UIKit.framework in Frameworks */,
 				69CFDF381506097E00F0C0AE /* MessageUI.framework in Frameworks */,
 				69CFDF361506096700F0C0AE /* QuartzCore.framework in Frameworks */,
@@ -457,6 +457,12 @@
 				69CFDF321506085100F0C0AE /* OpenGLES.framework in Frameworks */,
 				69CFDD5F1506039500F0C0AE /* Foundation.framework in Frameworks */,
 				69CFDD611506039500F0C0AE /* CoreGraphics.framework in Frameworks */,
+				84E2462917919DB10019F113 /* ioapi.a in Frameworks */,
+				84E2462A17919DB10019F113 /* libBTstack.a in Frameworks */,
+				84E2462B17919DB10019F113 /* libfreetype.a in Frameworks */,
+				84E2462C17919DB10019F113 /* libpng15.a in Frameworks */,
+				84E2462D17919DB10019F113 /* unzip.a in Frameworks */,
+				84E2462E17919DB10019F113 /* zip.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -466,6 +472,11 @@
 		69CFDD4D1506039500F0C0AE = {
 			isa = PBXGroup;
 			children = (
+				8470C1031795ACCF005F5168 /* iTunesArtwork */,
+				84AE73D817903611000CD71E /* icon-72.png */,
+				8465BE15178D211700EBD918 /* icon@2x.png */,
+				8465BE13178D20CE00EBD918 /* icon.png */,
+				8465BE09178D0DCC00EBD918 /* Default-568h@2x.png */,
 				69E5584115061D51001407C0 /* EmuFramework */,
 				69CFDD5B1506039500F0C0AE /* Frameworks */,
 				69CFDD73150603F600F0C0AE /* Imagine */,
@@ -486,13 +497,13 @@
 		69CFDD5B1506039500F0C0AE /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				69CFDF4415060C5C00F0C0AE /* ioapi.o */,
-				69E5585415061EA6001407C0 /* libBTstack.a */,
-				69CFDF4515060C5C00F0C0AE /* libfreetype.a */,
-				69CFDF4615060C5C00F0C0AE /* libpng15.a */,
+				84E2462317919DB10019F113 /* ioapi.a */,
+				84E2462417919DB10019F113 /* libBTstack.a */,
+				84E2462517919DB10019F113 /* libfreetype.a */,
+				84E2462617919DB10019F113 /* libpng15.a */,
+				84E2462717919DB10019F113 /* unzip.a */,
+				84E2462817919DB10019F113 /* zip.a */,
 				69E5586015061F5B001407C0 /* libz.dylib */,
-				69CFDF4715060C5C00F0C0AE /* unzip.o */,
-				69CFDF4815060C5C00F0C0AE /* zip.o */,
 				69CFDF33150608C800F0C0AE /* AudioToolbox.framework */,
 				69CFDD601506039500F0C0AE /* CoreGraphics.framework */,
 				69CFDD5E1506039500F0C0AE /* Foundation.framework */,
@@ -1177,7 +1188,6 @@
 			isa = PBXGroup;
 			children = (
 				69CFDF2F1506064200F0C0AE /* config.h */,
-				69CFDF301506064200F0C0AE /* meta.h */,
 			);
 			name = gen;
 			sourceTree = "<group>";
@@ -1404,7 +1414,6 @@
 		69E558A1150645C7001407C0 /* Resources */ = {
 			isa = PBXGroup;
 			children = (
-				69E558A81506468D001407C0 /* overlays64.png */,
 				69E558A91506468D001407C0 /* overlays128.png */,
 				69E558A2150645E5001407C0 /* padButton.png */,
 				69E558A615064624001407C0 /* Vera.ttf */,
@@ -1439,7 +1448,7 @@
 		69CFDD4F1506039500F0C0AE /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastUpgradeCheck = 0420;
+				LastUpgradeCheck = 0460;
 				ORGANIZATIONNAME = "Gingco.Net New Media GmbH";
 			};
 			buildConfigurationList = 69CFDD521506039500F0C0AE /* Build configuration list for PBXProject "MD" */;
@@ -1464,12 +1473,15 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				69E5585E15061F32001407C0 /* build.mk in Resources */,
 				69E558A4150645E5001407C0 /* padButton.png in Resources */,
 				69E558A5150645E5001407C0 /* xButton.png in Resources */,
 				69E558A715064624001407C0 /* Vera.ttf in Resources */,
-				69E558AA1506468D001407C0 /* overlays64.png in Resources */,
 				69E558AB1506468D001407C0 /* overlays128.png in Resources */,
+				8465BE0A178D0DCC00EBD918 /* Default-568h@2x.png in Resources */,
+				8465BE14178D20CE00EBD918 /* icon.png in Resources */,
+				8465BE16178D211700EBD918 /* icon@2x.png in Resources */,
+				84AE73D917903611000CD71E /* icon-72.png in Resources */,
+				8470C1041795ACD0005F5168 /* iTunesArtwork in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1565,13 +1577,18 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ARCHS = armv7;
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
 				CLANG_ENABLE_OBJC_ARC = YES;
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
 				COPY_PHASE_STRIP = NO;
-				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_C_LANGUAGE_STANDARD = "compiler-default";
 				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_OPTIMIZATION_LEVEL = s;
 				GCC_PREPROCESSOR_DEFINITIONS = (
 					"DEBUG=1",
 					"$(inherited)",
@@ -1580,6 +1597,7 @@
 				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
 				GCC_WARN_ABOUT_MISSING_PROTOTYPES = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				HEADER_SEARCH_PATHS = (
 					"MD/**",
@@ -1587,10 +1605,13 @@
 					"MD.emu/**",
 					"imagine/**",
 				);
-				IPHONEOS_DEPLOYMENT_TARGET = 4.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				ONLY_ACTIVE_ARCH = YES;
 				OTHER_CFLAGS = "-DSysDDec=float";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = NO;
+				VALID_ARCHS = "armv7 armv7s";
 			};
 			name = Debug;
 		};
@@ -1598,14 +1619,23 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ARCHS = armv7;
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
 				CLANG_ENABLE_OBJC_ARC = YES;
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
 				COPY_PHASE_STRIP = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_C_LANGUAGE_STANDARD = "compiler-default";
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
 				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
 				GCC_WARN_ABOUT_MISSING_PROTOTYPES = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				HEADER_SEARCH_PATHS = (
 					"MD/**",
@@ -1613,28 +1643,30 @@
 					"MD.emu/**",
 					"imagine/**",
 				);
-				IPHONEOS_DEPLOYMENT_TARGET = 4.2;
-				OTHER_CFLAGS = (
-					"-DSysDDec=float",
-					"-DNS_BLOCK_ASSERTIONS=1",
-				);
+				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = "-DSysDDec=float";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
+				VALIDATE_PRODUCT = NO;
+				VALID_ARCHS = "armv7 armv7s";
 			};
 			name = Release;
 		};
 		69CFDD711506039500F0C0AE /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "MD/MD-Prefix.pch";
 				INFOPLIST_FILE = "MD/MD-Info.plist";
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"\"$(SRCROOT)/imagine/bundle/darwin-iOS/armv7/lib\"",
-				);
+				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				LIBRARY_SEARCH_PATHS = "\"$(SRCROOT)/imagine/bundle/darwin-iOS/armv7_armv7s\"";
+				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				VALID_ARCHS = "armv7 armv7s";
 				WRAPPER_EXTENSION = app;
 			};
 			name = Debug;
@@ -1642,14 +1674,16 @@
 		69CFDD721506039500F0C0AE /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				CODE_SIGN_IDENTITY = "";
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "MD/MD-Prefix.pch";
 				INFOPLIST_FILE = "MD/MD-Info.plist";
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"\"$(SRCROOT)/imagine/bundle/darwin-iOS/armv7/lib\"",
-				);
+				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				LIBRARY_SEARCH_PATHS = "\"$(SRCROOT)/imagine/bundle/darwin-iOS/armv7_armv7s\"";
+				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				VALID_ARCHS = "armv7 armv7s";
 				WRAPPER_EXTENSION = app;
 			};
 			name = Release;

@@ -1,10 +1,10 @@
 # MD.emu #
 
-The code of MD.emu is copyright 2011 Robert Broglia.
+The code of MD.emu is copyright 2011-2013 Robert Broglia.
 
 This project is simply an Xcode project for it to allow easy
-installation on non-jailbroken iOS devices. It also serves as a
-Git mirror of the codebase.
+installation on non-jailbroken iOS devices.
+
 
 [MD.emu][1] is an Sega Genesis/Mega Drive and Master System/Mark III 
 emulator written in C++ for Android, iOS, and WebOS. It uses the
@@ -13,7 +13,7 @@ the [Imagine][5] engine. The source is released under the [GPLv3][2] license.
 
 ### Usage ###
 
-1. Install the app using Xcode (tested with 4.2 and 4.3).
+1. Install the app using the button bellow or you can clone this project and deploy via Xcode.
 2. Deploy ROMs using iTunes file sharing.
 3. When using iCade / iControlPad, you need to activate that in the
 settings of the app.
